@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Gaming Eger",
+        "price": 15990,
+        "is_offer": true
+    },
+    {
+        "name": "Egerpad",
+        "price": 232.4,
+        "is_offer": true
+    }
+]
